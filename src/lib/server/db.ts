@@ -327,6 +327,16 @@ function migrate(db: DatabaseSync) {
   } catch (e) {
     console.warn('[db] Add-on migration notice:', e);
   }
+  try {
+    // One-off: every hostel bed became £20 a night. user_version records that it ran, so prices changed in admin later are kept.
+    const { user_version: version } = db.prepare('PRAGMA user_version').get() as { user_version: number };
+    if (version < 1) {
+      db.exec('BEGIN IMMEDIATE; UPDATE hostel_beds SET price_per_night = 20; UPDATE hostel_rooms SET base_price_night = 20; PRAGMA user_version = 1; COMMIT;');
+    }
+  } catch (e) {
+    if (db.isTransaction) db.exec('ROLLBACK');
+    console.warn('[db] Hostel price migration notice:', e);
+  }
 }
 
 function seed(db: DatabaseSync) {

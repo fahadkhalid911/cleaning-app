@@ -8,7 +8,7 @@ export const HOSTEL_ROOMS_SEED: HostelRoom[] = [
     type: 'mixed',
     floor: 1,
     capacity: 6,
-    basePriceNight: 28,
+    basePriceNight: 20,
     description:
       'Spacious and bright 6-bed mixed dormitory with direct garden views. Features sturdy custom timber bunk pods, individual blackout privacy curtains, universal power outlets, reading lamps, and large lockable under-bed luggage drawers.',
     features: [
@@ -29,7 +29,7 @@ export const HOSTEL_ROOMS_SEED: HostelRoom[] = [
     type: 'female',
     floor: 2,
     capacity: 4,
-    basePriceNight: 32,
+    basePriceNight: 20,
     description:
       'Female-only 4-bed boutique dorm with soft ambient lighting, full-length dressing mirrors, hair dryers, and ensuite marble-tiled bathroom. Quiet, serene, and secure with restricted keycard access.',
     features: [
@@ -50,7 +50,7 @@ export const HOSTEL_ROOMS_SEED: HostelRoom[] = [
     type: 'deluxe',
     floor: 1,
     capacity: 8,
-    basePriceNight: 35,
+    basePriceNight: 20,
     description:
       'Japanese-inspired soundproof capsule sleeping pods. Maximum privacy with full sliding acoustic shutter doors, integrated smart ventilation, warm dimmable reading mood lights, and orthopaedic memory-foam mattresses.',
     features: [
@@ -71,7 +71,7 @@ export const HOSTEL_ROOMS_SEED: HostelRoom[] = [
     type: 'male',
     floor: 2,
     capacity: 4,
-    basePriceNight: 30,
+    basePriceNight: 20,
     description:
       'Male-only 4-bed dorm room with quiet courtyard facing windows. Generous ceiling height, robust steel-framed bunk beds, heavy acoustic curtains, and dedicated power hub at every pillow.',
     features: [
@@ -99,7 +99,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 1,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 27,
+    pricePerNight: 20,
     features: ['Upper Bunk with Safety Guard', 'Sturdy Ladder Access', 'Warm LED Reading Lamp', 'USB-A & USB-C Sockets', 'Locker #1A'],
   },
   {
@@ -112,7 +112,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 2,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 28,
+    pricePerNight: 20,
     features: ['Lower Bunk Ground Level', 'Full Blackout Curtain', 'Under-bed Large Luggage Drawer', 'Dual Power Sockets', 'Locker #1B'],
   },
   {
@@ -125,7 +125,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 1,
     hasWindowView: true,
     hasExtraStorage: true,
-    pricePerNight: 28,
+    pricePerNight: 20,
     features: ['Window Garden View', 'Upper Bunk Cozy Nook', 'Reading Light & Book Shelf', 'Dual Power Sockets', 'Locker #2A'],
   },
   {
@@ -138,7 +138,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 2,
     hasWindowView: true,
     hasExtraStorage: true,
-    pricePerNight: 29,
+    pricePerNight: 20,
     features: ['Window View Lower Bunk', 'Blackout Curtain', 'Under-bed Drawer', 'Reading Lamp & Socket', 'Locker #2B'],
   },
   {
@@ -151,7 +151,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 1,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 27,
+    pricePerNight: 20,
     features: ['Upper Bunk Quiet Corner', 'Night Reading Lamp', 'USB Charger', 'Keycard Locker #3A'],
   },
   {
@@ -164,7 +164,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 2,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 28,
+    pricePerNight: 20,
     features: ['Lower Bunk Easy Access', 'Heavy Privacy Curtain', 'Under-bed Storage', 'USB-C Fast Plug', 'Locker #3B'],
   },
 
@@ -179,7 +179,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 1,
     hasWindowView: true,
     hasExtraStorage: true,
-    pricePerNight: 31,
+    pricePerNight: 20,
     features: ['Window View Upper Bunk', 'Wide Safety Guard', 'Warm Ambient Lamp', 'USB-C Fast Charge', 'Locker #F1A'],
   },
   {
@@ -192,7 +192,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 2,
     hasWindowView: true,
     hasExtraStorage: true,
-    pricePerNight: 33,
+    pricePerNight: 20,
     features: ['Window View Ground Level', 'Full Acoustic Privacy Curtain', 'Spacious Pull-Out Wardrobe Drawer', 'Locker #F1B'],
   },
   {
@@ -205,7 +205,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 1,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 31,
+    pricePerNight: 20,
     features: ['Cozy Upper Nest', 'Bedside Phone Shelf', 'Dimmable Reading Light', 'Locker #F2A'],
   },
   {
@@ -218,7 +218,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 2,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 32,
+    pricePerNight: 20,
     features: ['Lower Bunk Convenience', 'Blackout Drapes', 'Under-bed Storage Drawer', 'Locker #F2B'],
   },
 
@@ -233,7 +233,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 1,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 34,
+    pricePerNight: 20,
     features: ['Upper Soundproof Capsule', 'Sliding Privacy Shutter', 'Internal Airflow Fan', 'Smart Touch Control', 'Pod Locker #P1-U'],
   },
   {
@@ -246,7 +246,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 2,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 36,
+    pricePerNight: 20,
     features: ['Lower Capsule Suite', 'Sliding Privacy Shutter', 'Internal Airflow Fan', 'Integrated Wardrobe Locker', 'Pod Locker #P1-L'],
   },
   {
@@ -259,7 +259,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 1,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 34,
+    pricePerNight: 20,
     features: ['Upper Soundproof Capsule', 'Sliding Shutter', 'USB-C & Universal AC', 'Pod Locker #P2-U'],
   },
   {
@@ -272,7 +272,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 2,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 36,
+    pricePerNight: 20,
     features: ['Lower Soundproof Capsule', 'Ground Level Entry', 'Memory Foam Mattress', 'Pod Locker #P2-L'],
   },
   {
@@ -285,7 +285,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 1,
     hasWindowView: true,
     hasExtraStorage: true,
-    pricePerNight: 35,
+    pricePerNight: 20,
     features: ['Window Side Upper Capsule', 'Skylight View', 'Sliding Shutter', 'Mood Lighting', 'Pod Locker #P3-U'],
   },
   {
@@ -298,7 +298,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 2,
     hasWindowView: true,
     hasExtraStorage: true,
-    pricePerNight: 37,
+    pricePerNight: 20,
     features: ['Window Side Lower Capsule', 'Prime Spot', 'Sliding Shutter Door', 'Under-pod Drawer', 'Pod Locker #P3-L'],
   },
   {
@@ -311,7 +311,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 1,
     hasWindowView: true,
     hasExtraStorage: true,
-    pricePerNight: 35,
+    pricePerNight: 20,
     features: ['Quiet Corner Upper Capsule', 'Full Soundproof Isolation', 'Reading Nook', 'Pod Locker #P4-U'],
   },
   {
@@ -324,7 +324,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 2,
     hasWindowView: true,
     hasExtraStorage: true,
-    pricePerNight: 37,
+    pricePerNight: 20,
     features: ['Quiet Corner Lower Capsule', 'Ground Level Easy Access', 'Acoustic Door', 'Pod Locker #P4-L'],
   },
 
@@ -339,7 +339,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 1,
     hasWindowView: true,
     hasExtraStorage: true,
-    pricePerNight: 29,
+    pricePerNight: 20,
     features: ['Courtyard Window Upper Bunk', 'High Ceiling Headroom', 'Individual Lamp', 'Locker #M1A'],
   },
   {
@@ -352,7 +352,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 2,
     hasWindowView: true,
     hasExtraStorage: true,
-    pricePerNight: 31,
+    pricePerNight: 20,
     features: ['Courtyard Window Lower Bunk', 'Thick Privacy Curtain', 'Under-bed Storage', 'Locker #M1B'],
   },
   {
@@ -365,7 +365,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 1,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 29,
+    pricePerNight: 20,
     features: ['Upper Bunk', 'Solid Steel Construction', 'Universal Power Hub', 'Locker #M2A'],
   },
   {
@@ -378,7 +378,7 @@ export const HOSTEL_BEDS_SEED: HostelBed[] = [
     positionRow: 2,
     hasWindowView: false,
     hasExtraStorage: true,
-    pricePerNight: 30,
+    pricePerNight: 20,
     features: ['Lower Bunk', 'Blackout Drapes', 'Under-bed Drawer', 'Locker #M2B'],
   },
 ];

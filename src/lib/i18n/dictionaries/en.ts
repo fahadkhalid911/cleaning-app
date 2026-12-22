@@ -207,9 +207,9 @@ export const enDictionary: TranslationDictionary = {
   hostel: {
     metaTitle: 'Hostel & Bunk Bed Stays in Central London | Interactive Bed Selection',
     metaDesc:
-      'Book modern designer bunk beds and capsule pods in Central London from £28/night. Choose your exact upper or lower bed on our live airline-style graphical floorplan.',
+      'Book modern designer bunk beds and capsule pods in Central London from £20/night. Choose your exact upper or lower bed on our live airline-style graphical floorplan.',
     hero: {
-      badge: 'Central London Designer Hostel · From £28/night',
+      badge: 'Central London Designer Hostel · From £20/night',
       title: 'Book the Comfort',
       desc: 'Choose your exact bed before you arrive. Pick upper or lower tiers, window views, or cosy quiet corners on our real-time interactive floorplan. Complete with privacy curtains, bedside power hubs, and electronic lockers.',
       ctaLiveMap: 'Choose Your Bed on Live Map',
